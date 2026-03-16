@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Areperia La Florida | Arepas con pedido rapido</title>
+  <meta name="description" content="Arepas venezolanas en La Florida con pedidos directos por WhatsApp y pago en linea con Webpay.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark"></span>
+        <span>Areperia La Florida</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#pedidos">Pedidos</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav-cta js-whatsapp" href="#" target="_blank" rel="noreferrer">Pedir</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow-pill">100% venezolanas</p>
+        <h1>Areperia La <span>Florida</span></h1>
+        <p class="hero-text">
+          El sabor de Venezuela en cada mordida, con arepas recien hechas, pedido por
+          WhatsApp y pago simple con Webpay.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Ver menu</a>
+          <a class="button button-secondary js-whatsapp" href="#" target="_blank" rel="noreferrer">Hacer pedido</a>
+        </div>
+        <div class="hero-icons" aria-hidden="true">
+          <span>🫓</span>
+          <span>🧀</span>
+          <span>🥑</span>
+          <span>🍗</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="plate">
+          <div class="plate-badge">Top ventas</div>
+          <h2>Pedido rapido</h2>
+          <p>Selecciona tu sabor favorito, escribenos por WhatsApp y paga tu pedido con Webpay.</p>
+          <div class="price-row">
+            <strong>$2.500 CLP</strong>
+            <span>Sabores disponibles hoy</span>
+          </div>
+          <div class="card-actions">
+            <a class="button button-dark js-pay-link" href="#" target="_blank" rel="noreferrer">Pagar con Webpay</a>
+            <a class="text-link" href="#menu">Elegir sabor</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section menu" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Menu recomendado</p>
+        <h2>Arepas de varios sabores con un precio simple.</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card is-selected" data-flavor="Reina Pepiada" tabindex="0" role="button" aria-pressed="true">
+          <span class="tag">Clasica</span>
+          <h3>Reina Pepiada</h3>
+          <p>Pollo desmechado, aguacate y mayonesa casera.</p>
+          <strong>$2.500 CLP</strong>
+        </article>
+        <article class="menu-card" data-flavor="Pelua" tabindex="0" role="button" aria-pressed="false">
+          <span class="tag">Popular</span>
+          <h3>Pelua</h3>
+          <p>Carne mechada con queso amarillo fundido.</p>
+          <strong>$2.500 CLP</strong>
+        </article>
+        <article class="menu-card" data-flavor="Domino" tabindex="0" role="button" aria-pressed="false">
+          <span class="tag">Especial</span>
+          <h3>Domino</h3>
+          <p>Caraotas negras, queso blanco rallado y mantequilla.</p>
+          <strong>$2.500 CLP</strong>
+        </article>
+        <article class="menu-card" data-flavor="Sifrina" tabindex="0" role="button" aria-pressed="false">
+          <span class="tag">Extra</span>
+          <h3>Sifrina</h3>
+          <p>Reina pepiada con queso amarillo y toque dulce.</p>
+          <strong>$2.500 CLP</strong>
+        </article>
+      </div>
+      <div class="selection-bar">
+        <p>Seleccion actual: <strong class="js-selected-flavor">Reina Pepiada</strong></p>
+        <div class="hero-actions">
+          <a class="button button-primary js-whatsapp" href="#" target="_blank" rel="noreferrer">Pedir sabor seleccionado</a>
+          <a class="button button-secondary js-pay-link" href="#" target="_blank" rel="noreferrer">Pagar arepa</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section combos" id="combos">
+      <div class="section-heading">
+        <p class="eyebrow">Sabores</p>
+        <h2>Una seleccion corta para vender mejor.</h2>
+      </div>
+      <div class="combo-grid">
+        <article class="combo-card featured">
+          <p class="combo-label">Favorita</p>
+          <h3>Reina Pepiada</h3>
+          <p>Rellena, cremosa y perfecta para destacar en promociones.</p>
+          <strong>$2.500 CLP</strong>
+          <a class="button button-primary js-pay-link" href="#" target="_blank" rel="noreferrer">Pagar con Webpay</a>
+        </article>
+        <article class="combo-card">
+          <p class="combo-label">Tradicional</p>
+          <h3>Pelua</h3>
+          <p>Carne mechada con queso, una de las mas pedidas.</p>
+          <strong>$2.500 CLP</strong>
+          <a class="text-link js-whatsapp" href="#" target="_blank" rel="noreferrer">Pedir por chat</a>
+        </article>
+        <article class="combo-card">
+          <p class="combo-label">Vegetariana</p>
+          <h3>Domino</h3>
+          <p>Caraotas negras con queso blanco para un sabor bien casero.</p>
+          <strong>$2.500 CLP</strong>
+          <a class="text-link js-whatsapp" href="#" target="_blank" rel="noreferrer">Reservar</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section process" id="pedidos">
+      <div class="section-heading">
+        <p class="eyebrow">Pedido directo</p>
+        <h2>Completa tus datos y envia tu pedido por WhatsApp.</h2>
+      </div>
+      <form class="order-form" id="contacto">
+        <label class="form-field">
+          <span>Nombre</span>
+          <input class="js-order-name" type="text" name="name" placeholder="Tu nombre">
+        </label>
+        <label class="form-field">
+          <span>Telefono</span>
+          <input class="js-order-phone" type="tel" name="phone" placeholder="+56 9 XXXX XXXX">
+        </label>
+        <label class="form-field">
+          <span>Direccion de entrega</span>
+          <textarea class="js-order-address" name="address" rows="2" placeholder="Direccion completa"></textarea>
+        </label>
+        <label class="form-field">
+          <span>Notas adicionales (opcional)</span>
+          <textarea class="js-order-notes" name="notes" rows="2" placeholder="Sin picante, extra queso..."></textarea>
+        </label>
+        <div class="payment-note">
+          <h3>Datos para Transferencia / Webpay</h3>
+          <p>Banco / Cuenta: XXXXXXXXX</p>
+          <small>Puedes transferir directamente o pagar por Webpay. Envia tu comprobante por WhatsApp junto con tu pedido.</small>
+        </div>
+        <div class="order-actions">
+          <a class="button button-secondary js-pay-link" href="#" target="_blank" rel="noreferrer">Abrir Webpay</a>
+          <a class="button button-submit js-whatsapp" href="#" target="_blank" rel="noreferrer">Enviar pedido por WhatsApp</a>
+        </div>
+      </form>
+    </section>
+
+    <section class="section cta">
+      <div class="cta-box">
+        <div>
+          <p class="eyebrow">Listo para activar</p>
+          <h2>Cambia tus datos y empieza a recibir pedidos.</h2>
+        </div>
+        <div class="cta-actions">
+          <a class="button button-primary js-whatsapp" href="#" target="_blank" rel="noreferrer">Hablar por WhatsApp</a>
+          <a class="button button-secondary js-pay-link" href="#" target="_blank" rel="noreferrer">Abrir checkout</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <h3>Areperia La Florida</h3>
+      <p>Hecho con <span aria-hidden="true">&#10084;&#65039;</span> y mucho maiz <span aria-hidden="true">&#127805;</span></p>
+      <strong>100% orgullo venezolano</strong>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
